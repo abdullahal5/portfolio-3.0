@@ -1,4 +1,5 @@
 import Image from "next/image";
+import RippleImage from "./Rippleimage";
 
 const STACK = ["NestJS", "Next.js", "PostgreSQL", "Flutter"] as const;
 
@@ -91,13 +92,7 @@ export default function Hero() {
             "radial-gradient(ellipse 78% 85% at 50% 32%, black 45%, transparent 94%)",
         }}
       >
-        <Image
-          src="/portfolio.png"
-          alt="Your Name"
-          fill
-          className="object-cover object-top"
-          priority
-        />
+        <RippleImage src="/portfolio.png" alt="Your Name" />
       </div>
     </header>
   );
